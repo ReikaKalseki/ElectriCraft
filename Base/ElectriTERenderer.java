@@ -1,8 +1,8 @@
 /*******************************************************************************
  * @author Reika Kalseki
- * 
+ *
  * Copyright 2017
- * 
+ *
  * All rights reserved.
  * Distribution of the software in any form is only allowed with
  * explicit, prior permission from the owner.
@@ -25,6 +25,10 @@ import cpw.mods.fml.relauncher.SideOnly;
 
 @SideOnly(Side.CLIENT)
 public abstract class ElectriTERenderer extends TileEntityRenderBase implements TextureFetcher {
+
+	public String getTextureSubfolder() {
+		return "";
+	}
 
 	@Override
 	public final String getTextureFolder() {
